@@ -129,18 +129,18 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 ### Agent Memory
 
-* [glen](https://github.com/Glen-Web-App/glen-claude-code-plugin) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-16 - Shared team memory for coding agents. Recalls past decisions on every turn and records what you build, so your whole team's agents work from one history. ([Website](https://tryglen.com))
+* [glen](https://github.com/Glen-Web-App/glen-claude-code-plugin) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-25 - Shared team memory for coding agents. Recalls past decisions on every turn and records what you build, so your whole team's agents work from one history. ([Website](https://tryglen.com))
 
 ### Backend & Architecture
 
-* [maestro-orchestrate](https://github.com/josstei/maestro-orchestrate) ⭐ 491 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-02 - Multi-agent development orchestration coordinating 22 specialized subagents through 4-phase workflows with native parallel execution, persistent sessions, and standalone commands for code review, debugging, security audit, and more.
+* [maestro-orchestrate](https://github.com/josstei/maestro-orchestrate) ⭐ 492 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-02 - Multi-agent development orchestration coordinating 22 specialized subagents through 4-phase workflows with native parallel execution, persistent sessions, and standalone commands for code review, debugging, security audit, and more.
 * [backend-architect](./backend-architect) - Backend architecture patterns, API design, database schemas, and system design.
 * [mcp-builder](./mcp-builder) - Guides creation of high-quality MCP (Model Context Protocol) servers for integrating external APIs and services with LLMs.
 * [agent-sdk-dev](./agent-sdk-dev) - Claude Agent SDK development helper for building custom AI agents.
 
 ### DevOps & Performance
 
-* [Manifest](https://github.com/mnfst/manifest) ⭐ 7,653 | 🐛 52 | 🌐 TypeScript | 📅 2026-11-24 - Real-time cost observability for OpenClaw agents — track tokens, costs, messages, and model usage. Includes Claude Code [skill](https://github.com/mnfst/manifest/blob/main/skills/manifest/SKILL.md) ⭐ 7,653 | 🐛 52 | 🌐 TypeScript | 📅 2026-11-24 for guided setup. Self-hosted, OTLP ingestion, 28+ LLM models. ([Website](https://manifest.build))
+* [Manifest](https://github.com/mnfst/manifest) ⭐ 7,654 | 🐛 52 | 🌐 TypeScript | 📅 2026-11-24 - Real-time cost observability for OpenClaw agents — track tokens, costs, messages, and model usage. Includes Claude Code [skill](https://github.com/mnfst/manifest/blob/main/skills/manifest/SKILL.md) ⭐ 7,654 | 🐛 52 | 🌐 TypeScript | 📅 2026-11-24 for guided setup. Self-hosted, OTLP ingestion, 28+ LLM models. ([Website](https://manifest.build))
 * [perf](./perf) - Performance analysis and optimization. Identify bottlenecks and improve speed.
 * [audit-project](./audit-project) - Full project audit for code quality, dependencies, security, and best practices.
 * [MyVibe](https://www.myvibe.so) - Instant deployment to live URLs with `/myvibe:publish`.
@@ -155,7 +155,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 ### Developer Productivity
 
-* [context-mode](https://github.com/mksglu/claude-context-mode) ⭐ 34,451 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-24 - Process large outputs in sandboxed subprocesses, keeping only summaries in the context window. 98% context savings across 21 benchmarked scenarios.
+* [context-mode](https://github.com/mksglu/claude-context-mode) ⭐ 34,484 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-25 - Process large outputs in sandboxed subprocesses, keeping only summaries in the context window. 98% context savings across 21 benchmarked scenarios.
 
 * [codebase-graph](https://github.com/Phoenixrr2113/codebase-graph) ⭐ 7 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-16 - Code intelligence MCP server that builds knowledge graphs from source code with 42-language tree-sitter AST parsing and FalkorDB.
 
@@ -236,7 +236,7 @@ Please ensure your plugin:
 * [Claude Code Documentation](https://code.claude.com/docs)
 * [Plugin Development Guide](https://code.claude.com/docs/en/plugins)
 * [Discover Plugins](https://code.claude.com/docs/en/discover-plugins)
-* [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) ⭐ 80,250 | 🐛 1,922 | 🌐 Python | 📅 2026-09-18 - More skills and resources
+* [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) ⭐ 80,320 | 🐛 1,925 | 🌐 Python | 📅 2026-09-18 - More skills and resources
 
 ## License
 
@@ -244,4 +244,4 @@ MIT - See individual plugins for their specific licenses.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-24._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-25._

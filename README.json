@@ -115,7 +115,7 @@
                 "id": 1266594788,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-16T02:06:41Z",
+                "last_commit": "2026-11-25T09:07:40Z",
                 "open_issues": 0,
                 "owner": "Glen-Web-App",
                 "repo": "glen-claude-code-plugin",
@@ -152,7 +152,7 @@
                 "open_issues": 6,
                 "owner": "josstei",
                 "repo": "maestro-orchestrate",
-                "stars": 491,
+                "stars": 492,
                 "topics": [
                   "agentic",
                   "ai-agents",
@@ -201,7 +201,7 @@
                 "open_issues": 52,
                 "owner": "mnfst",
                 "repo": "llm-gateway",
-                "stars": 7653,
+                "stars": 7654,
                 "topics": [
                   "ai",
                   "ai-",
@@ -317,11 +317,11 @@
                 "id": 1164477708,
                 "language": "JavaScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-24T21:26:44Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-25T16:24:46Z",
+                "open_issues": 7,
                 "owner": "mksglu",
                 "repo": "context-mode",
-                "stars": 34451,
+                "stars": 34484,
                 "topics": [
                   "antigravity",
                   "claude",
@@ -589,7 +589,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-24T23:58:56.979Z",
+    "last_updated": "2026-11-25T23:42:34.300Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Plugins that let you extend Claude Code with custom commands, agents, hooks, and MCP servers through the plugin system.",
@@ -598,7 +598,7 @@
       "language": "JavaScript",
       "license": null,
       "last_commit": "2026-11-05T04:02:31Z",
-      "open_issues": 669,
+      "open_issues": 672,
       "owner": "composio-community",
       "repo": "awesome-claude-plugins",
       "stars": 2009,
