@@ -197,11 +197,11 @@
                 "id": 542185751,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-24T09:55:59Z",
-                "open_issues": 52,
+                "last_commit": "2026-11-26T12:18:06Z",
+                "open_issues": 55,
                 "owner": "mnfst",
                 "repo": "llm-gateway",
-                "stars": 7654,
+                "stars": 7658,
                 "topics": [
                   "ai",
                   "ai-",
@@ -317,11 +317,11 @@
                 "id": 1164477708,
                 "language": "JavaScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-25T16:24:46Z",
+                "last_commit": "2026-11-26T03:27:32Z",
                 "open_issues": 7,
                 "owner": "mksglu",
                 "repo": "context-mode",
-                "stars": 34484,
+                "stars": 34524,
                 "topics": [
                   "antigravity",
                   "claude",
@@ -589,7 +589,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T23:42:34.300Z",
+    "last_updated": "2026-11-26T23:55:59.343Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Plugins that let you extend Claude Code with custom commands, agents, hooks, and MCP servers through the plugin system.",
@@ -598,10 +598,10 @@
       "language": "JavaScript",
       "license": null,
       "last_commit": "2026-11-05T04:02:31Z",
-      "open_issues": 672,
+      "open_issues": 682,
       "owner": "composio-community",
       "repo": "awesome-claude-plugins",
-      "stars": 2009,
+      "stars": 2010,
       "topics": [
         "anthropic",
         "claude-ai",
