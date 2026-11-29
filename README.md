@@ -99,7 +99,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 ### Integrations
 
-* [kaggle-skill](https://github.com/shepsci/kaggle-skill) ⭐ 115 | 🐛 2 | 🌐 Python | 📅 2026-10-15 - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
+* [kaggle-skill](https://github.com/shepsci/kaggle-skill) ⭐ 116 | 🐛 2 | 🌐 Python | 📅 2026-11-29 - Complete Kaggle integration — account setup, competition reports, dataset/model downloads, notebook execution, submissions, and badge collection.
 * [connect-apps](./connect-apps) - Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services.
 
 ### Frontend & Design
@@ -133,14 +133,14 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 ### Backend & Architecture
 
-* [maestro-orchestrate](https://github.com/josstei/maestro-orchestrate) ⭐ 492 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-02 - Multi-agent development orchestration coordinating 22 specialized subagents through 4-phase workflows with native parallel execution, persistent sessions, and standalone commands for code review, debugging, security audit, and more.
+* [maestro-orchestrate](https://github.com/josstei/maestro-orchestrate) ⭐ 493 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-02 - Multi-agent development orchestration coordinating 22 specialized subagents through 4-phase workflows with native parallel execution, persistent sessions, and standalone commands for code review, debugging, security audit, and more.
 * [backend-architect](./backend-architect) - Backend architecture patterns, API design, database schemas, and system design.
 * [mcp-builder](./mcp-builder) - Guides creation of high-quality MCP (Model Context Protocol) servers for integrating external APIs and services with LLMs.
 * [agent-sdk-dev](./agent-sdk-dev) - Claude Agent SDK development helper for building custom AI agents.
 
 ### DevOps & Performance
 
-* [Manifest](https://github.com/mnfst/manifest) ⭐ 7,660 | 🐛 58 | 🌐 TypeScript | 📅 2026-11-26 - Real-time cost observability for OpenClaw agents — track tokens, costs, messages, and model usage. Includes Claude Code [skill](https://github.com/mnfst/manifest/blob/main/skills/manifest/SKILL.md) ⭐ 7,660 | 🐛 58 | 🌐 TypeScript | 📅 2026-11-26 for guided setup. Self-hosted, OTLP ingestion, 28+ LLM models. ([Website](https://manifest.build))
+* [Manifest](https://github.com/mnfst/manifest) ⭐ 7,663 | 🐛 64 | 🌐 TypeScript | 📅 2026-11-29 - Real-time cost observability for OpenClaw agents — track tokens, costs, messages, and model usage. Includes Claude Code [skill](https://github.com/mnfst/manifest/blob/main/skills/manifest/SKILL.md) ⭐ 7,663 | 🐛 64 | 🌐 TypeScript | 📅 2026-11-29 for guided setup. Self-hosted, OTLP ingestion, 28+ LLM models. ([Website](https://manifest.build))
 * [perf](./perf) - Performance analysis and optimization. Identify bottlenecks and improve speed.
 * [audit-project](./audit-project) - Full project audit for code quality, dependencies, security, and best practices.
 * [MyVibe](https://www.myvibe.so) - Instant deployment to live URLs with `/myvibe:publish`.
@@ -155,7 +155,7 @@ Claude Plugins are extensions that enhance Claude Code with custom slash command
 
 ### Developer Productivity
 
-* [context-mode](https://github.com/mksglu/claude-context-mode) ⭐ 34,558 | 🐛 10 | 🌐 JavaScript | 📅 2026-11-28 - Process large outputs in sandboxed subprocesses, keeping only summaries in the context window. 98% context savings across 21 benchmarked scenarios.
+* [context-mode](https://github.com/mksglu/claude-context-mode) ⭐ 34,601 | 🐛 12 | 🌐 JavaScript | 📅 2026-11-29 - Process large outputs in sandboxed subprocesses, keeping only summaries in the context window. 98% context savings across 21 benchmarked scenarios.
 
 * [codebase-graph](https://github.com/Phoenixrr2113/codebase-graph) ⭐ 7 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-16 - Code intelligence MCP server that builds knowledge graphs from source code with 42-language tree-sitter AST parsing and FalkorDB.
 
@@ -236,7 +236,7 @@ Please ensure your plugin:
 * [Claude Code Documentation](https://code.claude.com/docs)
 * [Plugin Development Guide](https://code.claude.com/docs/en/plugins)
 * [Discover Plugins](https://code.claude.com/docs/en/discover-plugins)
-* [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) ⭐ 80,517 | 🐛 1,939 | 🌐 Python | 📅 2026-09-18 - More skills and resources
+* [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) ⭐ 80,613 | 🐛 1,943 | 🌐 Python | 📅 2026-09-18 - More skills and resources
 
 ## License
 
@@ -244,4 +244,4 @@ MIT - See individual plugins for their specific licenses.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
